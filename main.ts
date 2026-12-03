@@ -11,7 +11,7 @@ const line =
 function main(): void {
   try {
     mkdirSync(outputDir, { recursive: true });
-    writeFileSync(`${outputDir}/result.txt`, `${line}\n`);
+    writeFileSync(`${outputDir}/review.txt`, line + "\n", "utf8");
   } catch (err) {
     console.error(err);
     process.exitCode = 1;
