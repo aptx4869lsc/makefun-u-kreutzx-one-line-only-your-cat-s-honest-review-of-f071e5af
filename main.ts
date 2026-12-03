@@ -5,8 +5,7 @@ const outputDir = "/output";
 // One Line Only: Your Cat's Honest Review of You
 // Winner pattern: specific nouns + second-person address + reversal ending + full word count.
 const line =
-  "You call that a meal? I watched you eat cold kibble over the sink at 2 a.m. " +
-  "while I waited by an empty bowl — you're not my owner, you're my roommate who pays rent in chin scratches.";
+  "You call yourself the provider? I watched you eat cold kibble over the sink at 2 a.m. while I waited by an empty bowl — you're not my owner, you're my roommate who pays rent in chin scratches.";
 
 function main(): void {
   try {
