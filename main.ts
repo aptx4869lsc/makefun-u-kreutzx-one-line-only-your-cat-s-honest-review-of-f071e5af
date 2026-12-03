@@ -11,9 +11,10 @@ const line =
 function main(): void {
   try {
     mkdirSync(outputDir, { recursive: true });
-    writeFileSync(outputDir + "/result.txt", line + "\n");
-  } catch {
-    // Output directory may not exist in every environment; the entry is the line itself.
+    writeFileSync(`${outputDir}/result.txt`, `${line}\n`);
+  } catch (err) {
+    console.error(err);
+    process.exitCode = 1;
   }
 }
 
